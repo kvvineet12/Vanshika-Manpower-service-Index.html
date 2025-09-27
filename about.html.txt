@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Vanshika Manpower</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Vanshika Manpower Services</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>Vanshika Manpower Services is a trusted provider of manpower solutions with 10+ years of experience. 
+       We specialize in providing skilled and unskilled workers, ensuring quality service for all industries.</p>
+  </section>
+
+  <footer>
+    <p>📞 +971-586648551 , +971-583049516 | ✉ info@vanshikamanpower.com</p>
+  </footer>
+</body>
+</html>

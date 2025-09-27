@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Vanshika Manpower</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Vanshika Manpower Services</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">Skilled Labour Supply</div>
+      <div class="card">Unskilled Labour Supply</div>
+      <div class="card">Security Guards</div>
+      <div class="card">Housekeeping & Cleaning Staff</div>
+      <div class="card">Construction Workers</div>
+      <div class="card">Technical Staff</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>📞 +971-586648551 , +971-583049516 | ✉ info@vanshikamanpower.com</p>
+  </footer>
+</body>
+</html>
